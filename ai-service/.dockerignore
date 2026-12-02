@@ -1,0 +1,8 @@
+# Lo que Docker NO debe copiar dentro de la imagen
+.venv
+__pycache__
+*.pyc
+.env
+notebooks
+data
+models
